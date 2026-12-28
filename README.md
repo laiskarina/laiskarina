@@ -1,2 +1,2 @@
-## Olá, Eu sou Lais Karina! 👋
+## Olá, Eu sou Lais Karina! 👩‍💻
 
